@@ -1,0 +1,24 @@
+The technical architecture is divided into hardware and software layers:
+
+\subsection{Hardware Layer}
+\begin{itemize}
+    \item Microcontrollers: ESP32 or Arduino boards for sensor and actuator control.
+    \item Sensors: temperature, humidity, CO2, pH, conductivity, turbidity, nitrate levels.
+    \item Actuators: pumps, LED grow lights, feeders, aeration systems.
+    \item Networking: MQTT broker for communication between modules.
+\end{itemize}
+
+\subsection{Software Layer}
+\begin{itemize}
+    \item Backend: C/C++ microservices for device control.
+    \item Middleware: MQTT + REST API for cross-module communication.
+    \item Frontend: React-based dashboard for real-time visualization.
+    \item Database: SQLite or PostgreSQL long-term storage.
+\end{itemize}
+
+\subsection{AI Layer}
+\begin{itemize}
+    \item Vision analysis for plant health.
+    \item Fish activity pattern detection.
+    \item Environmental anomaly prediction.
+\end{itemize}
